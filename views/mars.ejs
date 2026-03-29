@@ -1,0 +1,14 @@
+<%- include('partials/head.ejs') %>
+
+    <h1>The Solar System</h1>
+
+    <%- include('partials/nav.ejs') %>
+
+    <main>
+        <h2>Planet Mars</h2>
+        <p><%= planetMars.description %></p>
+        <img src="<%=   planetMars.image  %>" alt="Mars">
+    </main>
+
+
+<%- include('partials/footer.ejs') %>

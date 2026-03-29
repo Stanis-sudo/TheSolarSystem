@@ -1,0 +1,74 @@
+<%- include('partials/head.ejs') %>
+
+    <%- include('partials/nav.ejs') %>
+
+        <main class="container flex-grow-1">
+            <div class="row justify-content-center align-items-center text-center g-4">
+                <div class="col-12 col-md-10 col-lg-8">
+                    <h1>Planet <%= planetName %>
+                    </h1>
+                    <p>
+                        <%= planetInfo.description %>
+                    </p>
+                </div>
+
+            </div>
+            <div class="container justify-content-center align-items-center text-center">
+                <div class="row justify-content-center align-items-center text-center g-4">
+                    <div class="col-4">
+                        <img src="<%= planetInfo.image %>" alt="<%= planetName %>" class="img-fluid border border-6 border-light rounded">
+                    </div>
+                    <div class="col-4">
+                        <div class="card h-100 justify-content-top">
+                            <div class="card-body">
+                                <table class="table table-borderless mb-0">
+                                    <tbody>
+                                        <tr>
+                                            <th class="text-end pe-1">Distance from Sun:</th>
+                                            <td class="text-start">
+                                                <%= planetInfo.distanceFromSun %>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="text-end pe-1">Year Length:</th>
+                                            <td class="text-start">
+                                                <%= planetInfo.yearLength %>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="text-end pe-1">Radius:</th>
+                                            <td class="text-start">
+                                                <%= planetInfo.radius %>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="text-end pe-1">One Earth Day:</th>
+                                            <td class="text-start">
+                                                <%= planetInfo.oneEarthDay %>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="text-end pe-1">Moons:</th>
+                                            <td class="text-start">
+                                                <%= planetInfo.moons %>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th class="text-end pe-1">Website Link:</th>
+                                            <td class="text-start">
+                                                <a href="<%= planetInfo.websiteLink %>" target="_blank">
+                                                    Visit
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <%- include('partials/footer.ejs') %>

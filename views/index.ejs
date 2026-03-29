@@ -1,0 +1,18 @@
+<%- include('partials/head.ejs') %>
+
+    <style>
+        body {
+            background-image: url("<%= image %>");
+            background-size: cover;
+        }
+    </style>
+
+    <%- include('partials/nav.ejs') %>
+
+        <main class="flex-grow-1">
+            <div class="container text-center mt-5 mb-5">
+                <img src="/img/solar-system.png" alt="Solar System" class="img-fluid border border-5 border-white rounded" style="max-width: 600px;">
+            </div>
+        </main>
+
+        <%- include('partials/footer.ejs') %>
