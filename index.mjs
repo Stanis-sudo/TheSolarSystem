@@ -34,12 +34,14 @@ app.get('/', async (req, res) => {
 });
 
 app.get('/nasa', async (req, res) => {
+    console.log("nasa route hit");
     let apiKey = "9mUzIkhlZCZaOoMfspg7jMmwZCZ4LiRHtkgkambD";
-    const today = new Date().toISOString().split('T')[0];
+    const today = new Date().toLocaleDateString('en-CA');
     let url = `https://api.nasa.gov/planetary/apod?api_key=${apiKey}&date=${today}`;
     let response = await fetch(url);
     let data = await response.json();
     let podImage = data.url;
+    console.log(data);
     res.render("nasa", { "podImage": podImage, "podTitle": data.title, "podDescription": data.explanation, "podCopyright": data.copyright, "podDate": data.date });
 });
 
